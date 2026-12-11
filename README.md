@@ -226,6 +226,7 @@
 | **Yargı MCP** | Türk hukuk veritabanları MCP | Python | [GitHub](https://github.com/saidsurucu/yargi-mcp) |
 | **Autocorrect** | Türkçe yazım düzeltme | Python | [GitHub](https://github.com/autocorrect) |
 | **Türkçe Dil Bilgisi Düzeltici** | mBART50 ile grammar correction | Python | [HF](https://huggingface.co/yeniguno/mbart50-turkish-grammar-corrector) |
+| **uyap-udf** | PDF dosyasını UYAP UDF belgesine çeviren kütüphane, tarayıcıda PDF, Word ve UDF dönüştürücüleri | TypeScript | [GitHub](https://github.com/halitsever/uyap-pdf) |
 
 ---
 

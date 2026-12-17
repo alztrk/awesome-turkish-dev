@@ -170,6 +170,7 @@
 | **Patika.dev Topluluk** | Discord + mentorluk | [Discord](https://discord.gg/patikadev) |
 | **Yazılım Mimarileri** | Telegram: 3k+ üye | [Telegram](https://t.me/yazilimmimarileri) |
 | **Veri Bilimi Türkiye** | Telegram: 5k+ üye | [Telegram](https://t.me/veribilimiturkiye) |
+| **Cybergah Lab** | Telegram: siber güvenlik, OSINT, yerel yapay zekâ ve yazılım (Türkçe, English, Kurmancî) | [Telegram](https://t.me/cybergahlab) |
 
 ---
 

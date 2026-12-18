@@ -251,6 +251,7 @@
 | **Akbank Gençlik Akademisi** | Yazılım, finans, girişim eğitimleri | Ücretsiz | [Site](https://akbankgenclikakademisi.com/) |
 | **Turkcell Geleceği Yazanlar** | Mobil, web, siber güvenlik eğitimleri | Ücretsiz | [Site](https://gelecegiyazanlar.turkcell.com.tr/) |
 | **Arin Yazılım** | YouTube üzerinden yazılım eğitimleri | Ücretsiz | [YouTube](https://youtube.com/@arinyazilim) |
+| **Claude Code Türkçe Rehber** | Yazılımcı olmayanlar için sade Türkçe Claude Code rehberi: kurulum, ilk proje, Git ve güvenlik | Ücretsiz | [Site](https://berkantshn.github.io/claude-code-baslangic-rehberi/) |
 
 ---
 

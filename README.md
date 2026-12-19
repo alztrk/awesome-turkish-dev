@@ -213,6 +213,7 @@
 | **Tasarım Desenleri** | Çoklu dilde tasarım desenleri (Türkçe) | ⭐3346 | [GitHub](https://github.com/yusufyilmazfr/tasarim-desenleri-turkce-kaynak) |
 | **Alican Kiraz** | Türkçe LLM'ler: Mihenk (finans), Kızagan (reasoning), Omni | - | [HF](https://huggingface.co/AlicanKiraz0) |
 | **xfilter** | X.com onaylı hesap filtreleme eklentisi | - | [GitHub](https://github.com/alztrk/xfilter) |
+| **localdive** | OpenAI Skydive'ın tamamen yerel olarak çalışan, ücretsiz ve açık kaynaklı 1 numaralı alternatifi: bilgisayarınızda çalışan yerel modellerle sizi dinler, size yanıt verir ve istediğiniz işi yapar | ⭐472 | [GitHub](https://github.com/EschatiaLabs/localdive) |
 
 ---
 

@@ -170,6 +170,7 @@
 | **Patika.dev Topluluk** | Discord + mentorluk | [Discord](https://discord.gg/patikadev) |
 | **Yazılım Mimarileri** | Telegram: 3k+ üye | [Telegram](https://t.me/yazilimmimarileri) |
 | **Veri Bilimi Türkiye** | Telegram: 5k+ üye | [Telegram](https://t.me/veribilimiturkiye) |
+| **DevHub** | Türkiye'deki geliştiricileri şehir şehir listeleyen, proje paylaşımı ve soru-cevap sunan ücretsiz topluluk | [Web](https://devhub.com.tr/) |
 
 ---
 
@@ -215,6 +216,7 @@
 | **Alican Kiraz** | Türkçe LLM'ler: Mihenk (finans), Kızagan (reasoning), Omni | - | [HF](https://huggingface.co/AlicanKiraz0) |
 | **xfilter** | X.com onaylı hesap filtreleme eklentisi | - | [GitHub](https://github.com/alztrk/xfilter) |
 | **localdive** | OpenAI Skydive'ın tamamen yerel olarak çalışan, ücretsiz ve açık kaynaklı 1 numaralı alternatifi: bilgisayarınızda çalışan yerel modellerle sizi dinler, size yanıt verir ve istediğiniz işi yapar | ⭐472 | [GitHub](https://github.com/EschatiaLabs/localdive) |
+| **Open Translate Meet** | Canlı tercümanı olan, kendi sunucunda çalışan görüntülü toplantı uygulaması (Rust) | - | [GitHub](https://github.com/emreocell/Open-Translate-Meet) |
 
 ---
 

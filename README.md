@@ -207,6 +207,7 @@
 | **KIP** | Türkçe gramer tabanlı programlama dili | ⭐882 | [GitHub](https://github.com/kip) |
 | **BorsaPy** | Türkiye finans piyasaları Python kütüphanesi | ⭐660 | [GitHub](https://github.com/saidsurucu/borsapy) |
 | **Borsa MCP** | BIST + ABD borsa verileri MCP sunucusu | ⭐601 | [GitHub](https://github.com/saidsurucu/borsa-mcp) |
+| **buymeatokens** | Geliştiricinin yapay zekâ araç faturasına kullanıcıların destek olabildiği sayfa ve README rozeti | - | [GitHub](https://github.com/Renanuya/buymeatokens-oss) |
 | **ihalent** | Türk kamu ihale sonuç istihbaratı: EKAP sonuç ilanlarından firma geçmişi, kırım dağılımı ve rekabet metrikleri (CLI + MCP) | - | [GitHub](https://github.com/gulmezeren2-byte/ihalent) |
 | **Turkish BERT** | DBMDZ Türkçe BERT modelleri | ⭐576 | [GitHub](https://github.com/stefan-it/turkish-bert) |
 | **SplitWire-Turkey** | İnternet kısıt aşma aracı | ⭐568 | [GitHub](https://github.com/cagritaskn/SplitWire-Turkey) |

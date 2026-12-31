@@ -232,6 +232,7 @@
 | **Türkçe Dil Bilgisi Düzeltici** | mBART50 ile grammar correction | Python | [HF](https://huggingface.co/yeniguno/mbart50-turkish-grammar-corrector) |
 | **uyap-udf** | PDF dosyasını UYAP UDF belgesine çeviren kütüphane, tarayıcıda PDF, Word ve UDF dönüştürücüleri | TypeScript | [GitHub](https://github.com/halitsever/uyap-pdf) |
 | **Kişisel Veri Maskeleme** | Belgeyi yapay zekâya vermeden önce TC kimlik no, IBAN, telefon ve adları bilgisayarda maskeleyen Windows programı; Claude Code ve Antigravity eklentisi, yerel MCP sunucusu | Python | [GitHub](https://github.com/pckolog35/kisisel-veri-maskeleme) |
+| **wold** | Claude Code, Codex, OpenCode ve on kod aracını daha tek anahtarla Wold API'sindeki modellerle açan, oturumun ne tuttuğunu yazan Türkçe terminal komutu | Rust | [GitHub](https://github.com/umterden/wold-cli) |
 
 ---
 

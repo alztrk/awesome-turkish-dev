@@ -196,6 +196,7 @@
 | **Indeed Türkiye** | Türkiye iş ilanları | [Site](https://tr.indeed.com/) |
 | **LinkedIn Türkiye** | Profesyonel ağ | [Site](https://linkedin.com/) |
 | **Kariyer.net** | Türkiye'nin en büyük iş platformu | [Site](https://kariyer.net/) |
+| **Devlet Personel Alımı** | Kamu personel alımı, memur ve işçi ilanları ile KPSS duyuruları | [Site](https://devletpersonelalim.com/) |
 
 ---
 
